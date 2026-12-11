@@ -1,2 +1,4 @@
 <p align="center">
-<img width="799" height="96" alt="cooltext515832474919916" src="https://github.com/user-attachments/assets/63abf5ad-54b3-4889-b158-8692b67a03b6" />
+<img src="https://github.com/user-attachments/assets/9380614a-57a3-4e05-a30a-5597b8e54d09" />
+<p align="center">
+hi
