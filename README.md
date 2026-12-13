@@ -1,5 +1,5 @@
 <div align="center">
-<img width="590" height="444" alt="New Project_lineboil_8fps" src="https://github.com/user-attachments/assets/5addf26a-975f-42dd-ab4a-ec917cf7289f" />
+<img width="566" height="420" alt="New Project" src="https://github.com/user-attachments/assets/9f3004af-7366-4c6e-8f87-ff8dbd4a2d13" />
 
 </div>
 
